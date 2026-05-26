@@ -1,0 +1,17 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
+.DS_Store
+.ipynb_checkpoints/
+
+dump.sql
+clean_dump.sql
+data/raw/venv/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
+.DS_Store
+.ipynb_checkpoints/
